@@ -1,0 +1,1186 @@
+
+@font-face {
+    font-family: "Oswald";
+    src: url("../fuentes/oswald/Oswald-Regular.ttf");
+}
+
+
+.contenedor{
+    width: 100%;
+     min-height: 100vh;
+
+    background-color: rgb(224, 175, 111);
+
+}
+
+.caja2{
+    width: 100%;
+    height: 90px;
+    background-color: #dfd1c3;
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+  
+
+}
+.menu{
+    display: flex;
+    gap:30px;
+    align-items: center; 
+    margin-right: 30px;
+}
+.menu a{
+    font-size: 15px;
+    color: #352312;
+   font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo_imagen{
+width: 80px;
+height: 50px;
+border: 2px solid;
+margin-left: 10px;
+
+}
+
+h1{
+   font-size: 30px;
+    color: #352312;
+  
+   margin-right: 20px;
+  
+}
+
+.caja3 {
+    width: 100%;
+    height: 550px;
+    position: relative;
+    overflow: hidden;
+    background-color: #2d1b0f;
+}
+/* Contenedor de las fotografías */
+.carrusel {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+/* Fotografías del carrusel */
+.imagen-slider {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 23%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+.imagen-slider.activa {
+    opacity: 1;
+}
+.imagen-slider:nth-child(2) {
+    object-fit: cover;
+    object-position: center 80%;
+}
+/* Degradado únicamente cuando está activa la portada */
+.carrusel.portada-activa::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to right,
+        rgba(45, 27, 15, 0.95) 0%,
+        rgba(45, 27, 15, 0.75) 25%,
+        rgba(45, 27, 15, 0.20) 45%,
+        rgba(45, 27, 15, 0) 60%
+    );
+    z-index: 1;
+    pointer-events: none;
+}
+
+
+/* Flechas del carrusel */
+.anterior,
+.siguiente {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 3;
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 22px;
+    cursor: pointer;
+}
+.anterior {
+    left: 20px;
+}
+
+.siguiente {
+    right: 20px;
+}
+.texto-inicio{
+    color: aliceblue;
+    padding: 80px;
+    display: inline-block;
+    font-size: 14px;
+    width:50%;
+    height: 100%;
+    max-width: 600px;
+    position: relative;
+    z-index: 2;
+  
+   
+
+}
+.texto-inicio h2 {
+    color: #f1d0a8;
+     font-size: 42px;
+
+     line-height: 1.15;
+     margin-top: 20%;
+    margin-bottom: 20px;
+   
+   }
+  
+/* parrafo*/
+.texto-inicio p {
+    color: white;
+    width:80%;
+   
+    font-size: 25px;
+    font-family:"Oswald";
+    line-height: 1,3;
+    
+}
+/*sobre nosotros*/
+.Caja4{
+    width:100%;
+    height:570px;
+    background-color:  #3b2617;
+    display: flex;
+    align-items: center;
+}
+.imagen-sobre{
+    width: 100%;
+    padding-left: 8%;
+}
+.imagen-sobre img {
+    width: 80%;
+    height: 345px;
+    border-radius:4px ;
+    object-fit: cover;
+   
+}
+.texto-sobre{
+    width:70%;
+    padding-left: 0;
+    padding-right: 5%;
+    transform: translateX(-40px);
+    
+     
+    }
+    .texto-sobre h2{
+        color: white;
+        font-size: 60px;
+        line-height: 1.1;
+        margin: 0%;
+    }
+    .linea{
+        width: 30%;
+        height:5px;
+        background-color:#e8c49c;
+        margin: 35px 0;
+    }
+    .texto-sobre p{
+        color: white;
+        font-family: "Oswald";
+        font-size: 20px;
+        line-height: 1.4;
+        margin:0;
+        text-align: justify;
+      
+    }
+    .caja5{
+        width: 100%;
+        height: 450px;
+        background-image:url(../img/Fondo.png);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        position: relative;
+    }
+    .cuadro{
+        width: 33%;
+        height:200px;
+        background-color: #3b2617;
+        padding: 40px;
+        margin: 3%; 
+        color: white;
+
+    }
+    h2{
+        font-family:"Oswald";
+        font-size: 45px;
+        line-height:1.1;
+        margin: 0;
+    }
+    .linea2{
+        width: 100px;
+        height: 5px;
+        background-color: #e8c49c;
+        margin: 30px 0;
+    }
+    .cuadro p{
+        font-family: Oswald;
+        font-size: 21px;
+        margin: 0;
+        line-height: 1.4;
+    }
+
+    /* Variedades de café*/
+    .caja6{
+        width: 100%;
+        min-height:600px;
+        background-color:#3b2617;
+        text-align: center;
+        padding: 70px 0;
+    }
+    .caja6 h2{
+        font-family: "Oswald";
+        font-size: 45px;
+        color: white;
+        margin: 0;
+    }
+    .linea3{
+       width: 100px;
+        height: 5px;
+        background-color: #e8c49c;
+        margin: 20px auto 40px ;
+    }
+   .tarjetas {
+    width: 82%;
+    margin: 0 auto;
+    display: flex;
+    justify-content:space-between;
+    gap: 30px;
+   }
+    .tarjeta {
+    width: 33.33%;
+    background-color: #82501f;
+    border-radius: 7px;
+    overflow: hidden;
+    border-bottom: 7px solid #e8e0d7;
+   
+   }
+   .tarjeta img{
+    width: 100%;
+    height: 230px;
+     object-fit: cover;
+     display: block;
+   }
+   .contenido-tarjeta{
+    text-align: left;
+    padding: 20px;
+   }
+   .contenido-tarjeta h3{
+
+    font-family: "Oswald";
+    font-size: 28px;
+    color: white;
+    margin: 0 0 15px;
+   }
+   .contenido-tarjeta p{
+    font-family: "Oswald";
+    font-size: 19px;
+    color: white;
+    line-height:1.35;
+    text-align: justify;
+   }
+/* proceso en 6 paso*/
+.caja7{
+    width: 100%;
+    min-height: 1200px;
+        background-color:#82501f;
+        text-align: center;
+        padding: 70px 0;
+        padding-bottom: 60px;
+}
+.caja7 h2{
+    font-family: "Oswald";
+    font-size: 45px;
+    color: white;
+     margin: 0;
+}
+ .linea4{
+       width: 100px;
+        height: 5px;
+        background-color: #e8c49c;
+        margin: 20px auto 40px ;
+    }
+    .proceso{
+        width: 82%;
+     min-height:600px;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+        text-align: center;
+       justify-content: center;
+       align-content: center;
+       margin: 0 auto;
+   
+    }
+    .imagen-arriba {
+   
+    background-color: #3b2617;
+    border-radius: 7px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    color: white;
+
+    
+    }
+    .imagen-arriba img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    
+}
+ .imagen-abajo {
+    background-color: #3b2617;
+    border-radius: 7px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    flex-direction: column-reverse;
+   
+
+    
+    }
+    .imagen-abajo img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+
+}
+.contenido2{
+    text-align: left;
+    padding: 20px;
+}
+.contenido2 h3{
+    font-size: 25px;
+    font-family: "Oswald";
+    margin: 0 0 15px;
+
+}
+.contenido2 p{
+    font-size: 18px;
+    font-family: "Oswald";
+    line-height: 1.4;
+    margin: 0;
+}
+.caja8 {
+    width: 100%;
+    height:600px;
+    background-color: #3b2615;
+    padding-top: 40px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  
+}
+
+/* TÍTULO */
+
+.titulo-contacto {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.titulo-contacto h2 {
+    color: white;
+    font-size: 38px;
+    margin: 0;
+    font-weight: bold;
+}
+
+.titulo-contacto span {
+    display: block;
+    width: 50px;
+    height: 3px;
+    background-color: #e8c39e;
+    margin: 20px auto 0;
+}
+
+
+/* CONTENIDO */
+
+.contenido-contacto {
+    width: 850px;
+    margin: auto;
+    display: flex;
+    gap: 80px;
+}
+
+
+/* INFORMACIÓN */
+
+.informacion-contacto {
+    width: 380px;
+    padding-top: 5px;
+}
+
+.informacion-contacto p {
+    color: white;
+    font-size: 18px;
+    margin: 12px 0;
+}
+
+
+/* FORMULARIO */
+
+.formulario-contacto {
+    width: 555px;
+}
+
+.fila-formulario {
+    display: flex;
+    gap: 30px;
+}
+
+.formulario-contacto input {
+    width: 100%;
+    height: 67px;
+    box-sizing: border-box;
+    border: none;
+    padding: 0 25px;
+    font-size: 17px;
+    margin-bottom: 16px;
+}
+
+.fila-formulario input {
+    width: 50%;
+}
+
+.formulario-contacto textarea {
+    width: 100%;
+    height: 100px;
+    box-sizing: border-box;
+    border: none;
+    padding: 20px 25px;
+    font-size: 17px;
+    resize: none;
+    margin-bottom: 15px;
+}
+
+.formulario-contacto input::placeholder,
+.formulario-contacto textarea::placeholder {
+    color: #999;
+}
+
+
+/* BOTÓN */
+
+.formulario-contacto button {
+    width: 100%;
+    height: 65px;
+    border: none;
+    background-color: #e8c39e;
+    color: #111;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.caja9 {
+    width: 100%;
+    height: 450px;
+    margin: 0;
+    padding: 0;
+}
+
+.caja9 iframe {
+    width: 100%;
+    height: 100%;
+    display: block;
+    border: none;
+}
+.caja10{
+    width: 100%;
+    height: 150px;
+    background-color:#120d07;
+   
+}
+.caja10 h2{
+    color: white;
+     font-family: "Oswald";
+     font-size: 25px;
+     padding: 30px;
+     margin: 0;
+     text-align: center;
+   
+}
+.caja10 h3{
+     color: white;
+     font-family: "Oswald",light;
+     font-size: 15px;
+     margin: 0%;
+     text-align: center;
+}
+body {
+    margin: 0;
+}
+/* Celular 600px o menos*/
+@media screen and (max-width: 600px){
+
+    .contenedor{
+        width: 100%;
+        min-height: 100vh;
+    }
+
+    .caja2{
+        width: 100%;
+        height: auto;
+        padding: 15px 0;
+        flex-direction: column;
+        gap: 18px;
+        box-sizing: border-box;
+     }
+     .logo{
+        justify-content: center;
+        width: 100%;
+        gap: 8px;
+     }
+     .logo_imagen{
+        margin-left: 0;
+        width: 45px;
+        height: 40px;
+        flex-shrink: 0;
+
+     }
+     .logo h1{
+        font-size: 24px;
+        margin: 0;
+     }
+        .menu {
+        width: 100%;
+        margin: 0;
+        padding: 0 12px;
+        box-sizing: border-box;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 18px;
+    }
+    .menu a{
+      font-size: 14px;
+    }
+     .caja3 {
+        width: 100%;
+        height: auto;
+        min-height: 480px;
+        box-sizing: border-box;
+    }
+    .carrusel {
+    height: 100%;
+    }
+    .imagen-slider {
+    object-position: center;
+    }
+    .texto-inicio{
+        font-size: 32px;
+        line-height: 1.15;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+    .texto-inicio h2 {
+        font-size: 32px;
+        line-height: 1.15;
+        margin-top: 70px;
+        margin-bottom: 20px;
+    }
+    .texto-inicio p{
+        width: 100%;
+        font-size: 18px;
+        line-height: 1.4;
+    }
+
+    /* sobre nosotros*/
+    .caja4{
+        width: 100%;
+        height: auto;
+        padding: 35px 0;
+        flex-direction: column;
+        box-sizing: border-box;
+        gap: 25px;
+       
+    }
+    .imagen-sobre{
+        width: 100%;
+        box-sizing: border-box;
+        padding: 0 20px;
+
+    }
+    .imagen-sobre img{
+        display: block;
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+    }
+    .texto-sobre{
+        width: 100%;
+        padding: 0 25px;
+        box-sizing: border-box;
+        transform: none;
+
+    }
+    .texto-sobre h2{
+        font-size: 36px;
+    }
+    
+
+    .linea {
+        width: 100px;
+        margin: 20px 0;
+    }
+
+    .texto-sobre p{
+        font-size: 17px; 
+        line-height: 1.5;
+
+
+    }
+
+   /* suscripcion */
+   .caja5{
+    width: 100%;
+    height: auto;
+    min-height: 350px;
+    padding: 25px 0;
+    justify-content: center;
+     background-attachment: scroll;
+      box-sizing: border-box;
+   }
+      .cuadro {
+        width: 90%;
+        height: auto;
+        margin: 0;
+        padding: 25px;
+        box-sizing: border-box;
+        background-color: rgba(59, 38, 23, 0.75);
+      
+        
+        
+    }
+    .cuadro h2{
+        font-size: 30px;
+    }
+    .linea2{
+        margin: 20px 0;
+    }
+    .cuadro p{
+        font-size: 18px;
+    }
+
+    /* Variedades de cafe*/
+
+    .caja6{
+        width: 100%;
+        min-height: 0;
+        padding: 20px 0;
+        box-sizing: border-box;
+    }
+    .caja6 h2{
+        font-size: 34px;
+        padding: 0 15px;
+    }
+    .tarjetas{
+        width: 90%;
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+    }
+    .tarjeta{
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .tarjeta img{
+        width: 100%;
+        height: 280px;
+        object-fit: cover;
+    }
+    .contenido-tarjeta{
+        padding: 20px;
+    }
+     .contenido-tarjeta h3 {
+        font-size: 25px;
+    }
+
+    .contenido-tarjeta p {
+        font-size: 17px;
+        line-height: 1.5;
+    }
+    /* Proceso en 6 pasos*/
+    .caja7{
+        width: 100%;
+        min-height: 0;
+        padding: 40px 0;
+        box-sizing: border-box;
+        
+    }
+    .caja7 h2{
+        font-size: 32px;
+        padding: 0 20px;
+        line-height: 1.2;
+
+    }
+    .proceso{
+        width: 90%;
+        min-height: 0;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 25px;
+
+    
+    }
+       .imagen-arriba,
+    .imagen-abajo {
+        width: 100%;
+        flex-direction: column;
+    }
+
+  .contenido2 {
+        padding: 20px;
+    }
+    .imagen-arriba img,
+    .imagen-abajo img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+    }
+     .contenido2 h3 {
+        font-size: 23px;
+    }
+    .contenido2 p {
+        font-size: 17px;
+        line-height: 1.5;
+    }
+    /* Contacto */
+    .caja8{
+       width:100%;
+       height: auto;
+       padding: 35px 20px;
+       box-sizing: border-box;
+    }
+    .titulo-contacto{
+     margin-bottom: 30px;
+    }
+    .titulo-contacto h2{
+
+        font-size: 34px;
+    }
+    .contenido-contacto{
+        width:100%;
+        margin:0 auto;
+        flex-direction: column;
+        gap: 25px;
+        box-sizing: border-box;
+    }
+    .informacion-contacto{
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .informacion-contacto p {
+        font-size: 16px;
+        overflow-wrap: anywhere;
+    }
+        .formulario-contacto {
+        width: 100%;
+        box-sizing: border-box;
+    }
+       .fila-formulario {
+        flex-direction: column;
+        gap: 0;
+    }
+     .fila-formulario input {
+        width: 100%;
+    }
+       .formulario-contacto input {
+        height: 55px;
+        padding: 0 15px;
+        font-size: 15px;
+    }
+
+    .formulario-contacto textarea {
+        width: 100%;
+        height: 120px;
+        padding: 15px;
+        font-size: 15px;
+        box-sizing: border-box;
+    }
+       .formulario-contacto button {
+        height: 55px;
+        font-size: 16px;
+    }
+    /* Mapa*/
+
+    .caja9{
+     width:100%;
+     height: 300px;
+    }
+     .caja9 iframe {
+        width: 100%;
+        height: 100%;
+    }
+     /* PIE DE PÁGINA */
+    .caja10 {
+        width: 100%;
+        height: auto;
+        min-height: 150px;
+        padding: 20px 10px;
+        box-sizing: border-box;
+    }
+
+    .caja10 h2 {
+        padding: 15px 0;
+        font-size: 24px;
+    }
+
+    .caja10 h3 {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+
+}
+@media screen and (max-width: 550px) {
+
+    /* IMAGEN Y TEXTO DE INICIO */
+    .caja3 {
+        width: 100%;
+        height: auto;
+        min-height: 450px;
+        box-sizing: border-box;
+    }
+    .imagen-slider {
+        object-position: 60% center;
+    }
+
+    .texto-inicio {
+        width: 100%;
+        height: auto;
+        padding: 25px 20px;
+        box-sizing: border-box;
+    }
+
+    .texto-inicio h2 {
+        font-size: 27px;
+        line-height: 1.15;
+        margin-top: 35px;
+        margin-bottom: 18px;
+        overflow-wrap: break-word;
+    }
+
+    .texto-inicio p {
+        width: 100%;
+        font-size: 16px;
+        line-height: 1.4;
+        overflow-wrap: break-word;
+    }
+
+    /* SOBRE NOSOTROS */
+    .Caja4 {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        padding: 25px 0;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        box-sizing: border-box;
+    }
+
+    .imagen-sobre {
+        width: 100%;
+        padding: 0 15px;
+        box-sizing: border-box;
+    }
+
+    .imagen-sobre img {
+        display: block;
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+    }
+
+    .texto-sobre {
+        width: 100%;
+        padding: 0 20px;
+        transform: none;
+        box-sizing: border-box;
+    }
+
+    .texto-sobre h2 {
+        font-size: 30px;
+        line-height: 1.2;
+        overflow-wrap: break-word;
+    }
+
+    .texto-sobre p {
+        font-size: 16px;
+        line-height: 1.5;
+        text-align: justify;
+    }
+
+    .linea {
+        width: 80px;
+        margin: 18px 0;
+    }
+}
+@media screen and (min-width: 601px) and (max-width: 1024px) {
+
+    /* ENCABEZADO */
+    .caja2 {
+        height: auto;
+        min-height: 90px;
+        flex-wrap: wrap;
+        padding: 15px 0;
+        gap: 15px;
+    }
+
+    .logo {
+        gap: 8px;
+    }
+
+    .logo_imagen {
+        width: 60px;
+        height: 45px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        margin: 0 15px;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+    /* INICIO */
+    .caja3 {
+        height: 500px;
+      }
+         .imagen-slider {
+        object-position: center;
+    }
+
+
+    .texto-inicio {
+        width: 65%;
+        max-width: none;
+        padding: 45px;
+        box-sizing: border-box;
+    }
+
+    .texto-inicio h2 {
+        font-size: 34px;
+        margin-top: 20%;
+    }
+
+    .texto-inicio p {
+        width: 100%;
+        font-size: 20px;
+        line-height: 1.3;
+    }
+
+    /* SOBRE NOSOTROS */
+    .Caja4 {
+        height: auto;
+        min-height: 500px;
+        padding: 45px 0;
+        box-sizing: border-box;
+    }
+
+    .imagen-sobre {
+        width: 50%;
+        padding-left: 4%;
+        box-sizing: border-box;
+    }
+
+    .imagen-sobre img {
+        width: 100%;
+        height: 300px;
+    }
+
+    .texto-sobre {
+        width: 50%;
+        padding: 0 4%;
+        box-sizing: border-box;
+        transform: none;
+    }
+
+    .texto-sobre h2 {
+        font-size: 38px;
+    }
+
+    .texto-sobre p {
+        font-size: 17px;
+    }
+
+    /* SUSCRIPCIÓN */
+    .caja5 {
+        min-height: 400px;
+        height: auto;
+        background-attachment: scroll;
+        padding: 30px 0;
+        box-sizing: border-box;
+    }
+
+    .cuadro {
+        width: 45%;
+        height: auto;
+        box-sizing: border-box;
+        padding: 25px;
+    }
+
+    .cuadro h2 {
+        font-size: 32px;
+    }
+
+    .cuadro p {
+        font-size: 18px;
+    }
+
+    /* VARIEDADES */
+    .caja6 {
+        box-sizing: border-box;
+        padding: 50px 0;
+    }
+
+    .tarjetas {
+        width: 92%;
+        gap: 18px;
+    }
+
+    .tarjeta {
+        width: calc((100% - 36px) / 3);
+        min-width: 0;
+    }
+
+    .tarjeta img {
+        height: 180px;
+    }
+
+    .contenido-tarjeta {
+        padding: 15px;
+    }
+
+    .contenido-tarjeta h3 {
+        font-size: 23px;
+    }
+
+    .contenido-tarjeta p {
+        font-size: 16px;
+    }
+
+    /* PROCESO EN 6 PASOS */
+    .caja7 {
+        min-height: 0;
+        box-sizing: border-box;
+        padding: 50px 0;
+    }
+
+    .caja7 h2 {
+        font-size: 36px;
+        padding: 0 20px;
+    }
+
+    .proceso {
+        width: 92%;
+        min-height: 0;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .imagen-arriba img,
+    .imagen-abajo img {
+        height: 200px;
+    }
+
+    .contenido2 {
+        padding: 15px;
+    }
+
+    .contenido2 h3 {
+        font-size: 22px;
+    }
+
+    .contenido2 p {
+        font-size: 16px;
+    }
+
+    /* CONTACTO */
+    .caja8 {
+        height: auto;
+        padding: 40px 25px;
+    }
+
+    .contenido-contacto {
+        width: 100%;
+        max-width: 850px;
+        gap: 30px;
+        box-sizing: border-box;
+    }
+
+    .informacion-contacto {
+        width: 35%;
+        min-width: 0;
+    }
+
+    .formulario-contacto {
+        width: 65%;
+        min-width: 0;
+    }
+
+    .fila-formulario {
+        gap: 15px;
+    }
+
+    /* MAPA */
+    .caja9 {
+        height: 350px;
+    }
+
+    /* PIE DE PÁGINA */
+    .caja10 {
+        height: auto;
+        min-height: 150px;
+        padding-bottom: 25px;
+    }
+}
+
+.texto-inicio.oculto {
+    display: none;
+}
+html {
+    scroll-behavior: smooth;
+}
